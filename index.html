@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axis Strategy | Global Management Consulting</title>
+    <meta name="description" content="Axis Strategyは、複雑化する世界市場において、企業の持続的な成長と変革を実現する戦略コンサルティングファームです。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: 権威性を出すための明朝体(Serif)と、読みやすいゴシック体の組み合わせ -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* 見出しは明朝体で知的に */
+        h1, h2, h3, h4 { font-family: 'Cormorant Garamond', 'Shippori Mincho', serif; }
+        /* 本文はゴシック体で可読性を確保 */
+        body { font-family: 'Lato', 'Hiragino Kaku Gothic Pro', 'Yu Gothic', sans-serif; }
+        
+        .fade-up { animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; transform: translateY(20px); }
+        @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="text-gray-300 bg-slate-900 antialiased selection:bg-amber-700 selection:text-white">
+
+    <!-- ナビゲーション -->
+    <header class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="text-2xl tracking-widest font-serif text-white uppercase border-2 border-white px-3 py-1 hover:bg-white hover:text-slate-900 transition duration-300">
+                Axis Strategy
+            </a>
+            
+            <nav class="hidden md:flex space-x-10 text-sm tracking-widest uppercase text-gray-400">
+                <a href="#about" class="hover:text-white transition duration-300">Who We Are</a>
+                <a href="#expertise" class="hover:text-white transition duration-300">Expertise</a>
+                <a href="#insights" class="hover:text-white transition duration-300">Insights</a>
+                <a href="#careers" class="hover:text-white transition duration-300">Careers</a>
+            </nav>
+
+            <a href="#contact" class="hidden md:inline-block text-xs tracking-widest uppercase font-bold text-white border-b border-amber-600 pb-1 hover:border-white transition duration-300">
+                Contact Us
+            </a>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- 背景画像：抽象的な建築物で構造と未来を表現 -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" alt="Architecture" class="w-full h-full object-cover opacity-30 grayscale contrast-125">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 container mx-auto px-6 text-center md:text-left">
+            <p class="fade-up text-amber-500 tracking-[0.3em] text-sm uppercase mb-6 font-bold">Strategic Consulting Firm</p>
+            <h1 class="fade-up delay-100 text-5xl md:text-7xl lg:text-8xl text-white font-medium leading-tight mb-8">
+                Clarity in<br>
+                Complexity.
+            </h1>
+            <p class="fade-up delay-200 text-lg md:text-xl text-gray-400 max-w-xl font-light leading-relaxed mb-12">
+                不確実性が高まる現代において、<br class="hidden md:block">
+                私たちは本質を見抜き、企業の変革と持続的な成長を導きます。
+            </p>
+            <div class="fade-up delay-300">
+                <a href="#expertise" class="inline-block px-8 py-4 bg-white text-slate-900 text-sm tracking-widest uppercase font-bold hover:bg-amber-600 hover:text-white transition duration-300 ease-out">
+                    Our Solutions
+                </a>
+            </div>
+        </div>
+        
+        <!-- スクロールダウンインジケーター -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce opacity-50">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- Mission / About -->
+    <section id="about" class="py-24 bg-slate-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl text-white mb-10 leading-snug font-serif">
+                "We define the path forward."
+            </h2>
+            <p class="text-gray-400 leading-loose text-lg font-light">
+                Axis Strategyは、世界50都市に拠点を構えるグローバル・コンサルティングファームです。
+                私たちの使命は、クライアントが直面する最も困難な経営課題に対し、
+                データに基づいた洞察と、実行可能な戦略を提供することです。<br><br>
+                短期的な利益だけでなく、社会的なインパクトと長期的な価値創造（Creating Shared Value）を追求し、
+                次世代のビジネスリーダーと共に未来を切り拓きます。
+            </p>
+            <div class="mt-16 grid grid-cols-3 gap-8 border-t border-white/10 pt-10">
+                <div>
+                    <div class="text-4xl font-serif text-amber-600 mb-2">50+</div>
+                    <div class="text-xs uppercase tracking-widest text-gray-500">Offices</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-serif text-amber-600 mb-2">2,000+</div>
+                    <div class="text-xs uppercase tracking-widest text-gray-500">Consultants</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-serif text-amber-600 mb-2">35</div>
+                    <div class="text-xs uppercase tracking-widest text-gray-500">Years History</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise / Services -->
+    <section id="expertise" class="py-24 bg-slate-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-white/10 pb-6">
+                <div>
+                    <h2 class="text-4xl text-white mb-2">Expertise</h2>
+                    <p class="text-gray-400 font-light">提供するソリューション</p>
+                </div>
+                <a href="#" class="hidden md:block text-amber-600 text-sm uppercase tracking-widest hover:text-white transition mt-4 md:mt-0">View All Services &toea;</a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-px bg-white/10 border border-white/10">
+                <!-- Service 1 -->
+                <div class="bg-slate-800 p-10 hover:bg-slate-700 transition duration-500 group cursor-pointer">
+                    <div class="text-amber-600 mb-6 opacity-80 group-hover:opacity-100">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl text-white mb-4 font-serif">Corporate Strategy</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        全社的なビジョン策定から、ポートフォリオ管理、新規事業開発まで。競争優位性を確立するための包括的な戦略を立案します。
+                    </p>
+                    <span class="text-white text-xs uppercase tracking-widest border-b border-transparent group-hover:border-amber-600 transition">Learn More</span>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-800 p-10 hover:bg-slate-700 transition duration-500 group cursor-pointer">
+                    <div class="text-amber-600 mb-6 opacity-80 group-hover:opacity-100">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl text-white mb-4 font-serif">Digital Transformation</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        AI・ビッグデータの活用によるオペレーション改革。レガシーシステムの刷新と、デジタル人材の育成を支援します。
+                    </p>
+                    <span class="text-white text-xs uppercase tracking-widest border-b border-transparent group-hover:border-amber-600 transition">Learn More</span>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-800 p-10 hover:bg-slate-700 transition duration-500 group cursor-pointer">
+                    <div class="text-amber-600 mb-6 opacity-80 group-hover:opacity-100">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h3 class="text-2xl text-white mb-4 font-serif">M&A / Finance</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        デューデリジェンスからPMI（統合プロセス）まで。クロスボーダー案件を含む、複雑なM&Aを成功へと導きます。
+                    </p>
+                    <span class="text-white text-xs uppercase tracking-widest border-b border-transparent group-hover:border-amber-600 transition">Learn More</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights / News -->
+    <section id="insights" class="py-24 bg-white text-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl mb-12 font-serif border-l-4 border-amber-600 pl-6">Latest Insights</h2>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Article 1 -->
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden mb-6 h-64 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" alt="AI Technology" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="text-xs font-bold text-amber-600 uppercase tracking-widest mb-2">Technology</div>
+                    <h3 class="text-2xl font-serif leading-tight mb-3 group-hover:text-amber-700 transition">生成AIがもたらす製造業の未来と課題</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        製造プロセスにおけるAI導入の実例と、経営者が直面する倫理的・法的リスクについての詳細レポート。
+                    </p>
+                    <span class="text-xs font-bold uppercase tracking-widest border-b border-slate-900 pb-0.5">Read Report</span>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden mb-6 h-64 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2032&auto=format&fit=crop" alt="Meeting" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="text-xs font-bold text-amber-600 uppercase tracking-widest mb-2">Management</div>
+                    <h3 class="text-2xl font-serif leading-tight mb-3 group-hover:text-amber-700 transition">2025年版 アジア市場参入戦略</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        急成長する東南アジア市場において、日本企業が勝ち抜くための組織構築とローカライゼーションの要諦。
+                    </p>
+                    <span class="text-xs font-bold uppercase tracking-widest border-b border-slate-900 pb-0.5">Read Report</span>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden mb-6 h-64 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=2071&auto=format&fit=crop" alt="Sustainability" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="text-xs font-bold text-amber-600 uppercase tracking-widest mb-2">Sustainability</div>
+                    <h3 class="text-2xl font-serif leading-tight mb-3 group-hover:text-amber-700 transition">脱炭素経営と企業価値評価の相関性</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        ESG投資が加速する中、サステナビリティへの取り組みがいかに株価と資金調達コストに影響するかを分析。
+                    </p>
+                    <span class="text-xs font-bold uppercase tracking-widest border-b border-slate-900 pb-0.5">Read Report</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote / Vision -->
+    <section class="py-32 bg-slate-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <svg class="w-12 h-12 text-amber-600 mx-auto mb-8 opacity-50" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.0547 15.1953 15.1172 17.5508 15.1172H18.6641V10.7422H17.5508C15.8984 10.7422 14.7305 11.2695 14.0469 12.3242V8.95312C14.0469 6.55078 15.7031 5.23438 19.0156 5.23438V9.33984C16.9453 9.33984 16.8984 9.45703 16.8984 10.6547V12.1172H19.0156V15.1172H16.8984V21H14.017ZM5.01562 21L5.01562 18C5.01562 16.0547 6.19531 15.1172 8.55078 15.1172H9.66406V10.7422H8.55078C6.89844 10.7422 5.73047 11.2695 5.04688 12.3242V8.95312C5.04688 6.55078 6.70312 5.23438 10.0156 5.23438V9.33984C7.94531 9.33984 7.89844 9.45703 7.89844 10.6547V12.1172H10.0156V15.1172H7.89844V21H5.01562Z"></path></svg>
+            <blockquote class="text-3xl md:text-5xl font-serif text-white leading-tight max-w-4xl mx-auto">
+                "Strategy is not about being better at what you do,<br>it's about being different at what you do."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-20 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <a href="#" class="text-xl tracking-widest font-serif uppercase border border-white px-2 py-1 inline-block mb-6">
+                    Axis Strategy
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Tokyo<br>
+                    New York<br>
+                    London<br>
+                    Singapore
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-6">Company</h4>
+                <ul class="space-y-3 text-sm font-light text-gray-300">
+                    <li><a href="#" class="hover:text-amber-600 transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Leadership</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Global Offices</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Alumni</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-6">Services</h4>
+                <ul class="space-y-3 text-sm font-light text-gray-300">
+                    <li><a href="#" class="hover:text-amber-600 transition">Strategy</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Digital & AI</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Transformation</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-6">Connect</h4>
+                <ul class="space-y-3 text-sm font-light text-gray-300">
+                    <li><a href="#" class="hover:text-amber-600 transition">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">Careers</a></li>
+                    <li><a href="#" class="hover:text-amber-600 transition">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 text-xs text-gray-600">
+            <p>&copy; 2024 Axis Strategy Inc. All Rights Reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
